@@ -1,0 +1,24 @@
+id,name,O,M,P,E,sigma,var,duration_days,people,effort_h,comment
+A01,Write and sign the project charter,3,4,5,4,0.33,0.11,4,1,32,
+A02,Build the WBS and the schedule baseline,4,5,8,5.33,0.67,0.44,5,4,160,Team total above 80 h; 40 h per person
+A03,"Set up the repository, CI and Docker Compose",2,3,5,3.17,0.50,0.25,3,1,24,
+A04,Design the database schema and Flyway migrations,4,6,10,6.33,1,1,6,1,48,
+A05,"Implement register, login and JWT",6,9,13,9.17,1.17,1.36,9,1,72,
+A06,Implement the quiz REST API,6,8,11,8.17,0.83,0.69,8,1,64,
+A07,Build the quiz editor pages,7,10,13,10,1,1,10,1,80,
+A08,Design the session state machine,2,3,5,3.17,0.50,0.25,3,2,48,"Session engine A08+A09+A10 = 15.0 expected days, inside 12-30"
+A09,Implement SessionRegistry and join by code,4,5,8,5.33,0.67,0.44,5,1,40,
+A10,Implement question open/close and the server timer,4,6,11,6.50,1.17,1.36,7,1,56,
+A11,Implement the WebSocket client library,7,9,12,9.17,0.83,0.69,9,1,72,
+A12,Implement scoring and the leaderboard service,4,6,9,6.17,0.83,0.69,6,1,48,
+A13,Build the host console page,7,10,13,10,1,1,10,1,80,
+A14,Build the student play page,6,8,11,8.17,0.83,0.69,8,1,64,
+A15,Implement the results page and CSV export,3,5,7,5,0.67,0.44,5,1,40,
+A16,Write engine and API integration tests,4,6,9,6.17,0.83,0.69,6,1,48,
+A17,Harden security and input validation,3,4,6,4.17,0.50,0.25,4,1,32,
+A18,Run end-to-end session tests on phones,2,3,5,3.17,0.50,0.25,3,2,48,
+A19,Run the load test with 100 simulated students,5,7,13,7.67,1.33,1.78,8,4,256,Whole team; 64 h per person
+A20,Write the host and student user guide,3,4,6,4.17,0.50,0.25,4,1,32,
+A21,Deploy the application on the VPS,3,4,8,4.50,0.83,0.69,5,2,80,
+A22,Run the pilot with 50 students,2,3,5,3.17,0.50,0.25,3,4,96,Whole team; 24 h per person
+TOTAL,Total effort (h),,,,,,,,,1520,"Largest variances: A19 (1.78), A05 (1.36), A10 (1.36)"

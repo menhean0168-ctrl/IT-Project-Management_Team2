@@ -1,0 +1,23 @@
+id,name,work_package,predecessors,relationship,lag_days,owner,note
+A01,Write and sign the project charter,1.1.1,,,0,PM,Charter signed by the sponsor
+A02,Build the WBS and the schedule baseline,1.1.2,A01,FS,0,PM,Plan v1.0 approved (M1); whole team contributes
+A03,"Set up the repository, CI and Docker Compose",1.2.1,A02,FS,0,S2,CI green on main
+A04,Design the database schema and Flyway migrations,1.2.2,A03,FS,0,S1,V1 migration applies on PostgreSQL
+A05,"Implement register, login and JWT",1.2.3,A04,FS,0,S1,Login returns a valid JWT
+A06,Implement the quiz REST API,1.3.1,A04,FS,0,S2,"Create, read, update, delete tests pass for quizzes and questions"
+A07,Build the quiz editor pages,1.3.2,A06,SS,3,S4,A quiz with 5 questions can be saved; SS+3: pages start once the JSON contract is agreed
+A08,Design the session state machine,1.4.1,A04,FS,0,S1,State diagram reviewed by the team
+A09,Implement SessionRegistry and join by code,1.4.1,A08,FS,0,S1,A second client joins with the code
+A10,Implement question open/close and the server timer,1.4.1,A09,FS,0,S1,Late answers are rejected by a test
+A11,Implement the WebSocket client library,1.4.2,A10,SS,4,S3,Client receives session events and reconnects; SS+4: starts on the agreed STOMP contract
+A12,Implement scoring and the leaderboard service,1.5.1,A10,FS,0,S2,Ranking unit tests pass
+A13,Build the host console page,1.4.3,"A05,A11",FS,0,S3,Host opens and closes a question
+A14,Build the student play page,1.4.4,"A05,A11",FS,0,S4,A phone joins and answers a question
+A15,Implement the results page and CSV export,1.5.2,A12,FS,0,S2,CSV of one session downloads
+A16,Write engine and API integration tests,1.6.1,"A06,A12",FS,0,S2,Test suite runs green in CI
+A17,Harden security and input validation,1.6.1,"A05,A06",FS,0,S1,Invalid input and wrong roles are rejected
+A18,Run end-to-end session tests on phones,1.6.1,"A07,A13,A14",FS,0,S4,One full session passes on 3 devices
+A19,Run the load test with 100 simulated students,1.6.1,"A13,A14,A15,A16,A17",FS,-2,S2,Load test report; lead FS-2: scripts are prepared while the last pages are finished
+A20,Write the host and student user guide,1.6.3,A19,FF,0,S3,Guide reviewed; FF: it finishes with the tests so it shows the tested version
+A21,Deploy the application on the VPS,1.6.2,"A18,A19,A20",FS,0,S2,App answers over HTTPS on gicitc.com; EXTERNAL dependency: VPS provisioned by the IT department
+A22,Run the pilot with 50 students,1.6.3,A21,FS,5,PM,Session results exported; FS+5: visible schedule reserve before the pilot
