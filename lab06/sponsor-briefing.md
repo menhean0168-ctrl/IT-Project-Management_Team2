@@ -14,3 +14,9 @@ xychart-beta
   line [150, 400, 700, 1000, 1350, 1700, 2050, 2400, 2700]
   line [150, 380, 640, 885, 1175, 1460, 1720, 2000, 2240]
   line [150, 395, 695, 985, 1320, 1660, 1980, 2300, 2800]
+
+  ```
+
+**Recommended Option (Option A + partial reserve):** We will remove the optional chat, guest join, and question-media features so the team can focus entirely on the core quiz experience and testing. We will release the remaining 90 USD contingency and use 200 USD from the existing management reserve—no extra budget outside what was already approved is required. This keeps the **Week 14 pilot with 50 students** firmly on schedule before the semester ends.
+
+**Decision Needed:** Please approve **CR-09** by **Monday, Week 10**.
